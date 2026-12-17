@@ -147,7 +147,6 @@ endif
 
 # Device-specific settings
 PRODUCT_PACKAGES += \
-    XiaomiDolby \
     XiaomiParts \
     DSPVolumeSynchronizer
 
